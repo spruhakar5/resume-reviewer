@@ -24,7 +24,7 @@ python3 app.py
 ```
 
 Then open:
-http://127.0.0.1:7860
+http://15.207.98.3:7860/
 
 ## Infrastructure
 
